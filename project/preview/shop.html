@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop — EHome Improvement Center</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/preview.css">
+</head>
+<body>
+  <div class="preview-note">Static design preview — Shop / catalog page. Back to <a href="index.html">Home</a></div>
+  <div id="site-header"><header class="site-header"><div class="container header-main"><a href="#" class="logo"><span class="logo-mark">E</span><span class="logo-text"><strong>EHOME</strong><small>Improvement Center</small></span></a></div></header></div>
+
+  <div class="page-banner">
+    <div class="container">
+      <h1>Shop All Products</h1>
+      <div class="breadcrumb"><a href="index.html">Home</a> / Shop</div>
+    </div>
+  </div>
+
+  <div class="container shop-layout">
+    <aside class="filter-panel">
+      <h3>Filters</h3>
+      <div class="filter-group">
+        <label for="fcat">Category</label>
+        <select id="fcat">
+          <option>All Categories</option>
+          <option>Electrical</option>
+          <option>Plumbing</option>
+          <option>Builders &amp; Hardware</option>
+          <option>Home Interior</option>
+          <option>Tiles &amp; Stones</option>
+        </select>
+      </div>
+      <div class="filter-group">
+        <label>Price Range (₱)</label>
+        <div class="price-inputs">
+          <input type="number" placeholder="Min" value="0">
+          <span>–</span>
+          <input type="number" placeholder="Max" value="50000">
+        </div>
+      </div>
+      <div class="filter-group">
+        <label><input type="checkbox" checked> On sale only</label>
+        <label><input type="checkbox"> In stock only</label>
+      </div>
+      <button class="btn btn-primary btn-block btn-sm">Apply Filters</button>
+      <button class="btn btn-outline btn-block btn-sm mt-1">Reset</button>
+    </aside>
+
+    <div>
+      <div class="shop-toolbar">
+        <span class="count">Showing 1–12 of 87 products</span>
+        <div>
+          <select>
+            <option>Sort: Newest</option>
+            <option>Price: Low to High</option>
+            <option>Price: High to Low</option>
+            <option>Name: A to Z</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="prod-grid">
+        <div class="prod-card">
+          <div class="prod-thumb">
+            <span class="badge badge-sale">-10%</span>
+            <img src="https://ehomeimprovement.com.ph/admin/productimages/CMA%20SKP-HMS2418%2024X18X9%20SS%20K%20SING%20DOUBLE%20BOW/CMA_SKP-HMS2418_24X18X9_SS_K_SING_DOUBLE_BOW-removebg-preview.png" alt="">
+          </div>
+          <div class="prod-body">
+            <div class="prod-cat">Plumbing</div>
+            <div class="prod-name">CMA SKP-HMS2418 24x18x9 SS Kitchen Sink Double Bowl</div>
+            <div class="prod-price"><span class="price">₱8,041.00</span><span class="price-old">₱9,460.00</span></div>
+            <div class="prod-actions"><a href="product.html" class="btn btn-primary btn-sm btn-block">View Product</a></div>
+          </div>
+        </div>
+        <div class="prod-card">
+          <div class="prod-thumb"><img src="https://ehomeimprovement.com.ph/admin/productimages/EC-FIREFLY%20RECEPTACLE%202%201%204%20WHITE/EC-FIREFLY%20RECEPTACLE%202%201%204%20WHITE.png" alt=""></div>
+          <div class="prod-body">
+            <div class="prod-cat">Electrical</div>
+            <div class="prod-name">Firefly Receptacle 2 1/4 White</div>
+            <div class="prod-price"><span class="price">₱23.00</span></div>
+            <div class="prod-actions"><a href="product.html" class="btn btn-primary btn-sm btn-block">View Product</a></div>
+          </div>
+        </div>
+        <div class="prod-card">
+          <div class="prod-thumb">
+            <span class="badge badge-out">Out of Stock</span>
+            <img src="https://ehomeimprovement.com.ph/admin/productimages/WD%20KM-01%20METAL%20WARDROBE/METAL%20WARDROBE%20WD%20KM-01.png" alt="">
+          </div>
+          <div class="prod-body">
+            <div class="prod-cat">Home Interior</div>
+            <div class="prod-name">Metal Wardrobe WD KM-01</div>
+            <div class="prod-price"><span class="price">₱14,699.00</span></div>
+            <div class="prod-actions"><a href="product.html" class="btn btn-outline btn-sm btn-block">View Product</a></div>
+          </div>
+        </div>
+        <div class="prod-card">
+          <div class="prod-thumb">
+            <span class="badge badge-sale">-20%</span>
+            <img src="https://ehomeimprovement.com.ph/admin/productimages/CMA%20SP-310%20SS304%20DUAL%20FUNCTION%20FAUCET%20WITH%20HAND%20SHOWER/CMA%20SP-310%20SS304%20DUAL%20FUNCTION%20FAUCET%20WITH%20HAND%20SHOWER.jpg" alt="">
+          </div>
+          <div class="prod-body">
+            <div class="prod-cat">Plumbing</div>
+            <div class="prod-name">CMA SP-310 SS304 Dual Function Faucet with Hand Shower</div>
+            <div class="prod-price"><span class="price">₱2,047.50</span><span class="price-old">₱2,730.00</span></div>
+            <div class="prod-actions"><a href="product.html" class="btn btn-primary btn-sm btn-block">View Product</a></div>
+          </div>
+        </div>
+        <div class="prod-card">
+          <div class="prod-thumb"><img src="https://ehomeimprovement.com.ph/admin/productimages/EVLA%20ESLF-200%20IP65%20200W%20SOLAR%20FLOOD%20LIGHT/EVLA%20ESLF-200%20IP65%20200W%20SOLAR%20FLOOD%20LIGHT.jpg" alt=""></div>
+          <div class="prod-body">
+            <div class="prod-cat">Electrical</div>
+            <div class="prod-name">Evla ESLF-200 IP65 200W Solar Flood Light</div>
+            <div class="prod-price"><span class="price">₱3,700.00</span></div>
+            <div class="prod-actions"><a href="product.html" class="btn btn-primary btn-sm btn-block">View Product</a></div>
+          </div>
+        </div>
+        <div class="prod-card">
+          <div class="prod-thumb"><img src="https://ehomeimprovement.com.ph/admin/productimages/TS-WH%20RAYO%2060X60%20C60017%20GRAY/A1.jpg" alt=""></div>
+          <div class="prod-body">
+            <div class="prod-cat">Tiles &amp; Stones</div>
+            <div class="prod-name">Rayo 60x60 Gray Floor Tile</div>
+            <div class="prod-price"><span class="price">₱305.00</span></div>
+            <div class="prod-actions"><a href="product.html" class="btn btn-primary btn-sm btn-block">View Product</a></div>
+          </div>
+        </div>
+        <div class="prod-card">
+          <div class="prod-thumb">
+            <span class="badge badge-sale">-20%</span>
+            <img src="https://ehomeimprovement.com.ph/admin/productimages/SY%20SOFA%202S%20201522%202BX/SY%20SOFA%202S%20201522%202BX.PNG" alt="">
+          </div>
+          <div class="prod-body">
+            <div class="prod-cat">Home Interior</div>
+            <div class="prod-name">SY Sofa 2-Seater 201522</div>
+            <div class="prod-price"><span class="price">₱9,836.00</span><span class="price-old">₱12,295.00</span></div>
+            <div class="prod-actions"><a href="product.html" class="btn btn-primary btn-sm btn-block">View Product</a></div>
+          </div>
+        </div>
+        <div class="prod-card">
+          <div class="prod-thumb"><img src="https://ehomeimprovement.com.ph/admin/productimages/ASAHI%20GAS%20STOVE%20GS-117%202BURNER%20QUALITY%20STAINLESS/ASAHI%20GAS%20STOVE%20GS-117%202BURNER%20QUALITY%20STAINLESS.jpg" alt=""></div>
+          <div class="prod-body">
+            <div class="prod-cat">Electrical</div>
+            <div class="prod-name">Asahi Gas Stove GS-117 2-Burner Stainless</div>
+            <div class="prod-price"><span class="price">₱2,000.00</span></div>
+            <div class="prod-actions"><a href="product.html" class="btn btn-primary btn-sm btn-block">View Product</a></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pagination">
+        <span class="current">1</span>
+        <a href="#">2</a>
+        <a href="#">3</a>
+        <a href="#">Next →</a>
+      </div>
+    </div>
+  </div>
+
+  <div id="site-footer"><footer class="site-footer"><div class="container"><div class="footer-bottom"><span>Preview footer</span></div></div></footer></div>
+  <script src="assets/js/preview.js"></script>
+</body>
+</html>

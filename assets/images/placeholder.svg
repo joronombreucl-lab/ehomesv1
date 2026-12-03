@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#eef0ee"/>
+  <g fill="none" stroke="#8b928c" stroke-width="4">
+    <path d="M170 90 h60 v120 h-60 z"/>
+    <path d="M170 130 h60 M170 170 h60 M200 90 v120"/>
+  </g>
+  <text x="200" y="245" font-family="Segoe UI, sans-serif" font-size="16" fill="#6b736d" text-anchor="middle">No image available</text>
+</svg>

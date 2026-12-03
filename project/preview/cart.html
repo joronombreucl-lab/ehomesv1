@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shopping Cart — EHome Improvement Center</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/preview.css">
+</head>
+<body>
+  <div class="preview-note">Static design preview — Cart &amp; checkout. Back to <a href="shop.html">Shop</a></div>
+  <div id="site-header"><header class="site-header"><div class="container header-main"><a href="#" class="logo"><span class="logo-mark">E</span><span class="logo-text"><strong>EHOME</strong><small>Improvement Center</small></span></a></div></header></div>
+
+  <div class="page-banner">
+    <div class="container">
+      <h1>Shopping Cart</h1>
+      <div class="breadcrumb"><a href="index.html">Home</a> / Cart</div>
+    </div>
+  </div>
+
+  <div class="container cart-layout">
+    <div>
+      <table class="cart-table">
+        <thead>
+          <tr><th>Product</th><th>Price</th><th>Quantity</th><th>Total</th><th></th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>
+              <div class="cart-item">
+                <img src="https://ehomeimprovement.com.ph/admin/productimages/CMA%20SP-310%20SS304%20DUAL%20FUNCTION%20FAUCET%20WITH%20HAND%20SHOWER/CMA%20SP-310%20SS304%20DUAL%20FUNCTION%20FAUCET%20WITH%20HAND%20SHOWER.jpg" alt="">
+                <div><div class="name">CMA SP-310 Dual Function Faucet</div><div class="cat">Plumbing</div></div>
+              </div>
+            </td>
+            <td>₱2,047.50</td>
+            <td>
+              <div class="qty-selector">
+                <button type="button">−</button>
+                <input type="text" value="1" readonly>
+                <button type="button">+</button>
+              </div>
+            </td>
+            <td><strong>₱2,047.50</strong></td>
+            <td><button class="link-danger">Remove</button></td>
+          </tr>
+          <tr>
+            <td>
+              <div class="cart-item">
+                <img src="https://ehomeimprovement.com.ph/admin/productimages/TS-WH%20RAYO%2060X60%20C60017%20GRAY/A1.jpg" alt="">
+                <div><div class="name">Rayo 60x60 Gray Floor Tile</div><div class="cat">Tiles &amp; Stones</div></div>
+              </div>
+            </td>
+            <td>₱305.00</td>
+            <td>
+              <div class="qty-selector">
+                <button type="button">−</button>
+                <input type="text" value="10" readonly>
+                <button type="button">+</button>
+              </div>
+            </td>
+            <td><strong>₱3,050.00</strong></td>
+            <td><button class="link-danger">Remove</button></td>
+          </tr>
+        </tbody>
+      </table>
+      <a href="shop.html" class="btn btn-outline btn-sm mt-2">← Continue Shopping</a>
+    </div>
+
+    <aside class="summary-card">
+      <h3>Order Summary</h3>
+      <div class="summary-row"><span>Subtotal</span><span>₱5,097.50</span></div>
+      <div class="summary-row"><span>Estimated Delivery</span><span>Calculated at checkout</span></div>
+      <div class="summary-row total"><span>Total</span><span>₱5,097.50</span></div>
+      <a href="#" class="btn btn-primary btn-block mt-2">Proceed to Checkout</a>
+      <p class="muted text-center mt-2" style="font-size:0.8rem;">Payment methods: Cash on Delivery · Bank Transfer</p>
+    </aside>
+  </div>
+
+  <div id="site-footer"><footer class="site-footer"><div class="container"><div class="footer-bottom"><span>Preview footer</span></div></div></footer></div>
+  <script src="assets/js/preview.js"></script>
+</body>
+</html>

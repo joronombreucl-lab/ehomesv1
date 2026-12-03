@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard — EHome Improvement Center</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/preview.css">
+</head>
+<body class="admin-body">
+  <div class="preview-note">Static design preview — Admin dashboard. Public pages: <a href="index.html">Home</a> · <a href="shop.html">Shop</a></div>
+
+  <div class="admin-topbar">
+    <div class="container">
+      <span class="logo-mark">E</span>
+      <strong>EHome Admin</strong>
+      <span class="spacer"></span>
+      <span style="font-size:0.85rem;">Administrator</span>
+    </div>
+  </div>
+
+  <div class="admin-shell">
+    <aside class="admin-sidebar">
+      <a href="#" class="active">📊 Dashboard</a>
+      <a href="#">📦 Products</a>
+      <a href="#">🗂️ Categories</a>
+      <a href="#">🧾 Orders</a>
+      <a href="#">👥 Customers</a>
+      <a href="#">✉️ Inquiries</a>
+      <a href="#">⚙️ Settings</a>
+      <a href="#">↩ Back to Store</a>
+    </aside>
+
+    <main class="admin-content">
+      <h1>Dashboard</h1>
+      <p class="page-sub">Store overview — Tuesday, December 2, 2026</p>
+
+      <div class="stat-grid">
+        <div class="stat-card">
+          <div class="stat-icon" style="background:var(--green-50);color:var(--green-700);">📦</div>
+          <div><div class="num">87</div><div class="lbl">Total Products</div></div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon" style="background:var(--beige-100);color:var(--amber-600);">🧾</div>
+          <div><div class="num">124</div><div class="lbl">Total Orders</div></div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon" style="background:var(--green-50);color:var(--green-700);">👥</div>
+          <div><div class="num">56</div><div class="lbl">Customers</div></div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon" style="background:var(--red-50);color:var(--red-600);">⏳</div>
+          <div><div class="num">7</div><div class="lbl">Pending Orders</div></div>
+        </div>
+      </div>
+
+      <div class="two-col">
+        <div class="panel">
+          <div class="panel-head">
+            <h2>Recent Orders</h2>
+            <a href="#" class="btn btn-outline btn-sm">View All</a>
+          </div>
+          <div class="table-wrap" style="border:0;">
+            <table class="data-table">
+              <thead><tr><th>Order</th><th>Customer</th><th>Date</th><th>Total</th><th>Status</th></tr></thead>
+              <tbody>
+                <tr><td>#1042</td><td>Maria Santos</td><td>Dec 2, 2026</td><td>₱5,097.50</td><td><span class="order-status st-pending">Pending</span></td></tr>
+                <tr><td>#1041</td><td>Juan Dela Cruz</td><td>Dec 1, 2026</td><td>₱12,499.00</td><td><span class="order-status st-processing">Processing</span></td></tr>
+                <tr><td>#1040</td><td>Angela Reyes</td><td>Nov 30, 2026</td><td>₱2,835.75</td><td><span class="order-status st-completed">Completed</span></td></tr>
+                <tr><td>#1039</td><td>Paolo Mendoza</td><td>Nov 29, 2026</td><td>₱1,278.00</td><td><span class="order-status st-completed">Completed</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="panel">
+          <h2>Sales Summary</h2>
+          <div class="summary-row"><span>This month</span><strong>₱184,320.00</strong></div>
+          <div class="summary-row"><span>Last month</span><strong>₱161,900.00</strong></div>
+          <div class="summary-row"><span>Average order</span><strong>₱2,940.00</strong></div>
+          <div class="summary-row total"><span>Low stock alerts</span><span>3 products</span></div>
+          <h2 class="mt-3">Latest Inquiries</h2>
+          <div class="summary-row"><span>Maria S.</span><span class="muted">Tile quotation</span></div>
+          <div class="summary-row"><span>Unknown</span><span class="muted">Commercial space lease</span></div>
+        </div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
